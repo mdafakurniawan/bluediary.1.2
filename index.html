@@ -9,6 +9,8 @@
     <title>BlueDiary</title>
 
     <link rel="stylesheet" href="style.css">
+    
+    <link rel="manifest" href="manifest.json">
 </head>
 <body>
 <header>
@@ -117,6 +119,12 @@
  <div id="toast">
     ✅ Cerita berhasil disimpan!
 </div>
+
+ <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
 
 </body>
 </html>
