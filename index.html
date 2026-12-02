@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+    
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1976d2">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BlueDiary</title>
@@ -8,15 +11,30 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header>
+    
+     <button id="darkMode">
+🌙 Dark Mode
+</button>
 
-    <header>
-        <h1>📖 BlueDiary</h1>
-        <p>Catat setiap cerita, simpan setiap kenangan.</p>
-        <p>
-           Cerita ku di mulai dari sini..
-        </p>
-       
-    </header>
+    <h1>📖 BlueDiary</h1>
+
+    <h2 id="sapaan"></h2>
+
+    <p>Catat setiap cerita, simpan setiap kenangan.</p>
+
+    <p id="tanggalSekarang"></p>
+
+</header>
+    
+    <section class="dashboard">
+
+    <div class="box">
+        <h3>📚 Total Cerita</h3>
+        <span id="totalCerita">0</span>
+    </div>
+
+</section>
 
     <main>
 
@@ -68,6 +86,13 @@
         </section>
 
         <section class="daftar">
+            
+            <div class="search-box">
+    <input
+        type="text"
+        id="cari"
+        placeholder="🔍 Cari cerita...">
+</div>
 
             <h2>Daftar Cerita</h2>
 
@@ -88,6 +113,10 @@
     <footer>
     <p>© 2026 BlueDiary. Dibuat oleh Dapa 💙</p>
 </footer>
+
+ <div id="toast">
+    ✅ Cerita berhasil disimpan!
+</div>
 
 </body>
 </html>
